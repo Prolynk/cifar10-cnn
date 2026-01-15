@@ -1,0 +1,20 @@
+# CIFAR-10 CNN Project Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Deep Learning
+tensorflow>=2.10.0
+
+# Data Processing
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Image Processing
+scikit-image>=0.19.0
+Pillow>=9.0.0
+
+# Utilities
+tqdm>=4.64.0

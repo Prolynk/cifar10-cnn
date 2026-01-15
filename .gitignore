@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Model files (large)
+*.keras
+*.h5
+*.pkl
+saved_models/*
+!saved_models/.gitkeep
+
+# Outputs (regenerable)
+outputs/*
+!outputs/.gitkeep
+
+# Dataset cache
+data/cifar-10-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
